@@ -1,1 +1,1 @@
-copyright 2017
+© 2017 ui-automation. 
